@@ -14,7 +14,7 @@ Proyecto final del curso (ruta B): la Tienda SENA v2 se personalizó como **Tecn
 - **Orquestación con Compose:** `compose.yaml` define `frontend` (`8080 → 80`), `backend` (`3000 → 3000`), `db` (`mysql:8.4`, sin puerto publicado, volumen con nombre `datos` y `healthcheck` con `mysqladmin ping`) y `adminer`, todos con `restart: unless-stopped`.
 - **Configuración separada del código:** Se creó `.env` con los valores reales (excluido por `.gitignore`) y `.env.example` con los mismos nombres y valores de ejemplo.
 - **Publicación de imágenes:** Se construyeron y publicaron `samidxx/api-tienda:3.0` y `samidxx/web-tienda:3.0`.
-- **Documentación del repositorio:** Se adaptaron `README.md`, `CONTRIBUTING.md`, `CHANGELOG.md`, `docs/COMMITS.md` y `docs/TESTING.md` al proyecto TecnoStore Samuel.
+- **Documentación del repositorio:** Se adaptaron `README.md`, `CONTRIBUTING.md`, `CHANGELOG.md` y `docs/COMMITS.md` al proyecto TecnoStore Samuel.
 
 ## Versión 2.1 — 2026-12-03
 

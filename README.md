@@ -35,7 +35,6 @@ No usar `docker compose down -v`, porque borra el volumen y todos los productos.
 - [Historial de cambios](CHANGELOG.md)
 - [Guía de colaboración](CONTRIBUTING.md)
 - [Convenciones de commits](docs/COMMITS.md)
-- [Evaluación funcional y pruebas](docs/TESTING.md)
 
 ## Autor
 Samuel Santiago Ramírez Fierro · Ficha 3407799
